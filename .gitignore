@@ -1,0 +1,77 @@
+# Chrome Profile Data - Cache and Large Files
+Default/Cache/Cache_Data/
+Default/Code Cache/
+GraphiteDawnCache/
+
+# Chrome Profile Databases
+*.db
+*.db-journal
+*.leveldb
+*.ldb
+
+# Chrome Profile Logs
+*.log
+*.log.old
+
+# Chrome Session and IndexedDB
+Default/Session Storage/
+Default/IndexedDB/
+Default/Local Storage/leveldb/
+
+# Chrome State Databases
+Default/GCM Store/
+Default/Site Characteristics Database/
+Default/Extension Scripts/
+Default/Extension Rules/
+Default/Extension State/
+Default/shared_proto_db/
+Default/Sync Data/
+
+# Python - Virtual Environments
+.venv/
+venv/
+env/
+ENV/
+.env.local
+.env.*.local
+*.venv
+
+# Python - Cache and Build
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+*.egg
+
+# Secrets and Credentials
+.env
+.env.*
+!.env.example
+creds.txt
+credentials*
+*secret*
+*.pem
+*.key
+
+# OS Files
+.DS_Store
+Thumbs.db
+._.DS_Store
+._*
+
+# IDE and Editor Files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.project
+.pydevproject
+
+# Temporary Files
+*.tmp
+*.temp
+.tmp/
+temp/
